@@ -1,0 +1,21 @@
+{
+  "name": "pdfx-web",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Browser version of PDFx — bundle many PDFs into one shareable .pdfx file. 100% client-side.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "fflate": "0.8.3",
+    "pdf-lib": "1.17.1",
+    "pdfjs-dist": "5.7.284"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "vite": "6.3.5"
+  }
+}
